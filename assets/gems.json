@@ -1,0 +1,44 @@
+[
+    {
+      "id": 1,
+      "name": "Ruby",
+      "color": "Red",
+      "rarity": "Common",
+      "description": "A precious gemstone known for its vibrant red color and hardness."
+    },
+    {
+      "id": 2,
+      "name": "Emerald",
+      "color": "Green",
+      "rarity": "Uncommon",
+      "description": "A valuable gemstone with a beautiful green hue and excellent clarity."
+    },
+    {
+      "id": 3,
+      "name": "Sapphire",
+      "color": "Blue",
+      "rarity": "Rare",
+      "description": "A stunning gemstone prized for its deep blue color and durability."
+    },
+    {
+      "id": 4,
+      "name": "Amethyst",
+      "color": "Purple",
+      "rarity": "Common",
+      "description": "A semi-precious gemstone with a distinctive purple hue and unique crystal structure."
+    },
+    {
+      "id": 5,
+      "name": "Topaz",
+      "color": "Yellow",
+      "rarity": "Uncommon",
+      "description": "A versatile gemstone that comes in a variety of colors, including yellow, blue, and pink."
+    },
+    {
+      "id": 6,
+      "name": "Diamond",
+      "color": "Colorless",
+      "rarity": "Rare",
+      "description": "The most valuable and sought-after gemstone, known for its exceptional clarity and brilliance."
+    }
+  ]
